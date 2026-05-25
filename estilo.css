@@ -1,0 +1,193 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Trebuchet MS", Verdana, Arial, sans-serif;
+    background: radial-gradient(circle at top, #4c1d95, #1e1b4b 45%, #020617 100%);
+    color: #f8fafc;
+}
+
+/* ENCABEZADO */
+header {
+    text-align: center;
+    padding: 45px 15px;
+    background: linear-gradient(90deg, #3b0764, #2563eb, #7c3aed);
+    border-bottom: 3px solid #38bdf8;
+    box-shadow: 0 0 25px #2563eb;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+    color: #ffffff;
+    text-shadow: 0 0 12px #38bdf8;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #dbeafe;
+}
+
+/* MENÚ */
+nav {
+    background-color: rgba(15, 23, 42, 0.95);
+    text-align: center;
+    padding: 14px;
+    border-bottom: 2px solid #7c3aed;
+}
+
+nav a {
+    color: #e0f2fe;
+    text-decoration: none;
+    margin: 8px;
+    padding: 9px 13px;
+    border-radius: 8px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #7c3aed;
+    color: white;
+    box-shadow: 0 0 15px #38bdf8;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 28px;
+    background: rgba(15, 23, 42, 0.78);
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    border-radius: 18px;
+    box-shadow: 0 0 25px rgba(124, 58, 237, 0.55);
+}
+
+/* TÍTULOS */
+.contenedor h2 {
+    color: #38bdf8;
+    text-shadow: 0 0 8px #2563eb;
+    border-bottom: 2px solid #7c3aed;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+/* PÁRRAFOS */
+.contenedor p {
+    line-height: 1.7;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+/* IMÁGENES GAMER */
+.contenedor img {
+    display: block;
+    max-width: 100%;
+    width: 720px;
+    margin: 30px auto;
+    border-radius: 16px;
+    border: 2px solid #38bdf8;
+    box-shadow:
+        0 0 18px #38bdf8,
+        0 0 35px #7c3aed,
+        0 0 50px rgba(37, 99, 235, 0.8);
+}
+
+/* VIDEO */
+video,
+iframe {
+    display: block;
+    max-width: 100%;
+    width: 720px;
+    height: 400px;
+    margin: 30px auto;
+    border-radius: 16px;
+    border: 2px solid #38bdf8;
+    box-shadow:
+        0 0 18px #38bdf8,
+        0 0 35px #7c3aed;
+}
+
+/* TABLAS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    overflow: hidden;
+    border-radius: 14px;
+    box-shadow: 0 0 18px rgba(56, 189, 248, 0.4);
+}
+
+th {
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    color: white;
+    padding: 14px;
+    font-size: 16px;
+}
+
+td {
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    padding: 13px;
+    text-align: center;
+    color: #e0f2fe;
+}
+
+tr:nth-child(even) {
+    background-color: rgba(124, 58, 237, 0.18);
+}
+
+tr:nth-child(odd) {
+    background-color: rgba(15, 23, 42, 0.8);
+}
+
+tr:hover {
+    background-color: rgba(56, 189, 248, 0.22);
+}
+
+/* LISTAS */
+ul, ol {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 18px;
+    background-color: #020617;
+    color: #c4b5fd;
+    border-top: 2px solid #38bdf8;
+    margin-top: 40px;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+}
+
+/* RESPONSIVE PARA CELULAR */
+@media (max-width: 700px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px auto;
+        width: 85%;
+    }
+
+    .contenedor {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+
+    video,
+    iframe {
+        height: 230px;
+    }
+}
